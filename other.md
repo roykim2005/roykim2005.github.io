@@ -10,4 +10,4 @@ Besides physics, I'm a big linguistics nerd. It turns out natural languages are 
 
 
 
-I'm a big martial arts fan. I have a 4th Dan black belt in WT Taekwondo and competed in regional and national championships in the 80 kg and 87+ kg divisions (sparring) until I got injured. Before that, I also competed in MMA, mostly middleweight. In Arizona, I coached at a TKD school and at my high school’s TKD club. 
+I'm a big martial arts fan. I have a 4th Dan black belt in WT Taekwondo and competed in regional and national championships in the 80 kg and 87+ kg divisions (sparring) until I got injured. I've also competed in MMA, mostly middleweight. In Arizona, I coached at a TKD school and at my high school’s TKD club. 
