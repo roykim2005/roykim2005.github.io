@@ -52,3 +52,7 @@ Given to graduate students, research scientists, and post-docs on Apr 10, 2026.
 **Technology & Science Undergraduate Research Forum (URF) 2026**  
 Poster presentation - Stable Mode-Hop-Free Feedback-and-Feedforward Loop to Extend the Tuning Range of External-Cavity Diode Lasers, Apr 17, 2026.  
 [Poster](assets/Kim_Shankar_Heinzen_URF.pdf)  
+
+**Lithium Spectroscopy Laser and its Pound-Drever-Hall (PDH) Lock Scheme**  
+Presentation/talk - Lithium Spectroscopy Laser and its Pound-Drever-Hall (PDH) Lock Scheme, Nov 30, 2026.  
+[Poster](assets/presentation_113026.pdf)  
