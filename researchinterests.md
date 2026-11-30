@@ -55,4 +55,4 @@ Poster presentation - Stable Mode-Hop-Free Feedback-and-Feedforward Loop to Exte
 
 **Lithium Spectroscopy Laser and its Pound-Drever-Hall (PDH) Lock Scheme**  
 Presentation/talk - Lithium Spectroscopy Laser and its Pound-Drever-Hall (PDH) Lock Scheme, Nov 30, 2026.  
-[Poster](assets/presentation_113026.pdf)  
+[Slides](assets/presentation_113026.pdf)  
