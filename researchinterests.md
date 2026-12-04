@@ -46,8 +46,8 @@ Poster presentation - A Dynamical Analysis of Espresso Flow, Mar 28, 2026.
 [Poster](assets/Kim_Roy_CTURC_poster_final_1.pdf)  
 
 **Intense Continuous Cold-Atom Source - PHY 395T**  
-In-class lecture/presentation on 'Intense continuous cold-atom source' (Phys. Rev. A 107, 013302).  
-Given to graduate students, research scientists, and post-docs on Apr 10, 2026.  
+In-class lecture/presentation on 'Intense continuous cold-atom source' (Phys. Rev. A 107, 013302), Apr 10, 2026.  
+Given to graduate students, research scientists, and post-docs.  
 
 **Technology & Science Undergraduate Research Forum (URF) 2026**  
 Poster presentation - Stable Mode-Hop-Free Feedback-and-Feedforward Loop to Extend the Tuning Range of External-Cavity Diode Lasers, Apr 17, 2026.  
@@ -55,4 +55,5 @@ Poster presentation - Stable Mode-Hop-Free Feedback-and-Feedforward Loop to Exte
 
 **Lithium Spectroscopy Laser and its Pound-Drever-Hall (PDH) Lock Scheme**  
 Presentation/talk - Lithium Spectroscopy Laser and its Pound-Drever-Hall (PDH) Lock Scheme, Nov 30, 2026.  
+Given at the Ultracold Atomic Physics Laboratory (University of Texas at Austin) & Kunz Research Group (DEVCOM Army Research Laboratory) joint group meeting.  
 [Slides](assets/presentation_113026.pdf)  
